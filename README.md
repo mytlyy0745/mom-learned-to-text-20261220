@@ -6,8 +6,8 @@ Entry for the make.fun competition
 
 One text message from a mom who has just learned to text — all caps,
 missing apostrophes, a secret meant for one person dropped into the
-family group chat, and the immediate panic of not knowing how to
-unsend it, signed off the way only a mom would.
+family group chat, and the immediate mom-logic fix of telling Mark
+to close his eyes, signed off the way only a mom would.
 
 ## Run
 
