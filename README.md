@@ -7,7 +7,8 @@ Entry for the make.fun competition
 One text message from a mom who has just learned to text — all caps,
 missing apostrophes, a secret meant for one person dropped into the
 family group chat, and the immediate mom-logic fix of telling Mark
-to close his eyes, signed off the way only a mom would.
+to close his eyes, signed off like a letter — "LOVE, MOM XO" —
+the way only a mom would.
 
 ## Run
 
